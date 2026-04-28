@@ -1,0 +1,30 @@
+{
+  "name": "hack-browser-data-ts",
+  "version": "0.2.0",
+  "description": "TypeScript port of HackBrowserData — Chromium dump (password/cookie/history/bookmark/download), list, CSV/JSON",
+  "type": "module",
+  "bin": {
+    "hack-browser-data-ts": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@primno/dpapi": "^1.0.0",
+    "commander": "^12.1.0",
+    "fast-glob": "^3.3.3",
+    "sql.js": "^1.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/sql.js": "^1.4.11",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "license": "MIT"
+}
